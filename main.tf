@@ -8,6 +8,7 @@ terraform {
     }
   }
 
+# edit the "bucket =" and "region =" to appropriate values 
   backend "s3" {
     bucket       = "terraform-state-aaronmcd"
     key          = "actions/state"
